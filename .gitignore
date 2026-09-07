@@ -1,10 +1,22 @@
+# environments and caches
 .venv/
 BAP/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+
+# manuscript sources, reviews and working material (kept out of the public repo)
 /paper/
+/overleaf/
+/review/
 /extensions/
+/Poster-BAP/
+/Slides/
+/BACKUP*
 tstex_modules/
 test/
+
+# any PDF at the repository root (papers, drafts, references); figures/ keeps its PDFs
+/*.pdf
+/*.txt
