@@ -3,7 +3,10 @@
 Code and figures accompanying the paper **"Bayesian Adversarial Privacy"** (Bell, Johnston, Luciano and Robert).
 
 <p align="center">
-  <img src="figures/bap_framework_white.png" alt="BAP Framework" width="800"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/bap_framework_dark.png">
+    <img src="figures/bap_framework_white.png" alt="BAP Framework" width="800"/>
+  </picture>
 </p>
 
 ## Contents
