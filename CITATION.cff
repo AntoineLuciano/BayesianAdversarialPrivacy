@@ -10,8 +10,8 @@ authors:
     given-names: Antoine
   - family-names: Robert
     given-names: "Christian P"
-version: "1.1.0"
-date-released: 2026-09-08
+version: "1.2.0"
+date-released: 2026-12-12
 url: "https://github.com/AntoineLuciano/BayesianAdversarialPrivacy"
 keywords:
   - Bayesian decision theory
